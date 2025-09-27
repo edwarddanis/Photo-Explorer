@@ -1,0 +1,8 @@
+# Photo Explorer - Python GUI application for finding photos in directories
+# Built with Python 3.11+ and tkinter (included in standard library)
+
+# No external dependencies required - uses only Python standard library:
+# - tkinter for GUI
+# - pathlib for file operations
+# - threading for non-blocking search
+# - os for directory operations
